@@ -1,6 +1,6 @@
 cask "keytos-connect" do
-  version "2.1.3"                       # bump per release (matches deploy.yml input)
-  sha256 "ca8d868c25b37be1a1b8c6bb38eb3211da164fd141ba6c91d35fa88e1cb9849e"
+  version "2.1.4"                       # bump per release (matches deploy.yml input)
+  sha256 "9fabd968f2980568f913986941f9497a9cb6d0b12912c2fc813bdb917be89e03"
 
   url "https://download.keytos.io/keytos-connect/main/Apple/KeytosConnect-#{version}.dmg"
   name "Keytos Connect"
