@@ -4,27 +4,27 @@
 class Keytos < Formula
   desc "Command-line interface for Keytos EZCA, EZRADIUS and EZSSH"
   homepage "https://www.keytos.io"
-  version "1.0.0"
+  version "1.0.1"
 
   on_macos do
     on_arm do
-      url "https://download.keytos.io/keytos-cli/1.0.0/keytos-osx-arm64.tar.gz"
-      sha256 "e5afa03808aa863165e67a5449516526a810db0bcbb2e2a144f8eb701fe03da9"
+      url "https://download.keytos.io/keytos-cli/1.0.1/keytos-osx-arm64.tar.gz"
+      sha256 "51c918785d36b8407f7578e3fa44e5e2d223bad828ac898d4cdae6586a2dec52"
     end
     on_intel do
-      url "https://download.keytos.io/keytos-cli/1.0.0/keytos-osx-x64.tar.gz"
-      sha256 "4eafa5c3869ab23a6d410bf45ba1ef99f680cd0c567997e75472d59d050cac94"
+      url "https://download.keytos.io/keytos-cli/1.0.1/keytos-osx-x64.tar.gz"
+      sha256 "cae8b3003b4dc03d6b822142f23537237639354cfea7f6ba15fb260dbd83fa7b"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://download.keytos.io/keytos-cli/1.0.0/keytos-linux-arm64.tar.gz"
-      sha256 "e42fb4810a351a7043f825c6cd48aa643d31fb9f76c6bbb56f2f5f1ba55f6550"
+      url "https://download.keytos.io/keytos-cli/1.0.1/keytos-linux-arm64.tar.gz"
+      sha256 "6c8fafc73edcd3c7025d00d46724fb062806a418342ca8b260575faefe18ec17"
     end
     on_intel do
-      url "https://download.keytos.io/keytos-cli/1.0.0/keytos-linux-x64.tar.gz"
-      sha256 "5062f8653edbef389ddd982f7723e17172c83b8ff3780d2963acedecb4dd38ed"
+      url "https://download.keytos.io/keytos-cli/1.0.1/keytos-linux-x64.tar.gz"
+      sha256 "8c52b77a4225b860cb38185b40fe44c3c45ad699d440fe33a5836890ea8a811d"
     end
   end
 
